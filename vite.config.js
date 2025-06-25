@@ -17,4 +17,4 @@ export default defineConfig({
     // This ensures React Router works properly in development
     historyApiFallback: true
   }
-})
+});
